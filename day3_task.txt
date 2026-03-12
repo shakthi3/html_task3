@@ -1,0 +1,116 @@
+1.  Learn what semantic tags are and why they are important for SEO & accessibility. Compare semantic vs non-semantic tags.
+
+semantic tags:
+
+Semantic tags are elements that clearly describe content inside them. 
+These tags help to understand the structure of a webpage.
+
+
+Important for SEO & accessibility:
+
+Search Engine Optimization :
+Search engines like Google can easily understand the structure of the webpage, which helps improve search ranking.
+
+Accessibility
+Semantic tags help screen readers understand the webpage layout, making websites easier to use for people with disabilities.
+
+
+Semantic vs Non-Semantic Tags
+
+      Semantic Tags	                         Non-Semantic Tags
+
+It Gives meaning to the content	             Do not give meaning
+Improve SEO and accessibility	             Mainly used for layout or styling
+Examples: <header>, <section>,<article>	     Examples: <div>, <span>
+
+
+
+ 2. Practice creating a webpage with a header and footer. 
+ Add title, logo, and footer info. 
+
+cafe.html
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe</title>
+    <link rel="stylesheet" href="design.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Cafe</h1>
+      <image src="image.png" alt="cafe logo" />
+    </header>
+    <article>
+      <p>
+        A cafe is a small restaurant where people go to relax, drink beverages,
+        and enjoy light food. Cafes are popular places for meeting friends,
+        studying, working, or spending leisure time. The atmosphere of a cafe is
+        usually calm and comfortable, making it a pleasant place for people to
+        sit and talk. Most cafes serve a variety of drinks such as coffee, tea,
+        juices, and milkshakes. Coffee is one of the most common items found in
+        cafes, and many people visit cafes mainly to enjoy different types of
+        coffee. In addition to beverages, cafes also offer snacks and light
+        meals. These may include sandwiches, cakes, pastries, cookies, and
+        sometimes simple breakfast or lunch items.
+      </p>
+    </article>
+    <main>
+      <h2>Menu</h2>
+      <ul>
+        <li>Cappuccino</li>
+        <li>Americano</li>
+        <li>Masala Tea</li>
+        <li>Green Tea</li>
+        <li>Lemon Tea</li>
+        <li>Cold Coffee</li>
+        <li>MilkShake</li>
+        <li>Fresh Juice</li>
+      </ul>
+    </main>
+    <footer>
+      <p>23,abc nagar, xyz street, Nesapakkam, ch-78</p>
+      <p>phone no.: 9876543210</p>
+      <p>email: cafe@gmail.com</p>
+      <p>open: 5.00 am - 9.00pm</p>
+    </footer>
+  </body>
+</html>
+
+design.css
+
+h1 {
+  font-size: 60px;
+  font-style: italic;
+  background-color: rgb(136, 116, 65);
+  color: rgb(54, 21, 2);
+}
+
+img {
+  height: 70px;
+  width: 70px;
+}
+
+h2 {
+  color: rgb(136, 116, 65);
+}
+
+footer p {
+  margin: 0px;
+  font-size: 13px;
+  display: block;
+  color: rgb(54, 21, 2);
+}
+
+
+
+
+
+
+
+
+
+
+
